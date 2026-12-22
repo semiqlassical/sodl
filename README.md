@@ -2,6 +2,10 @@
 
 **Version 1.0 · Working draft** · [Read SODL](licenses/SODL-1.0.md) · [Download the working text](https://raw.githubusercontent.com/semiqlassical/sodl/main/licenses/SODL-1.0.md) · [How to apply it](docs/applying.md)
 
+> **Repository licensing**
+>
+> [Section 9.4 of SODL](licenses/SODL-1.0.md#9-general-terms) governs reuse of the SODL license text. Supporting documentation, examples and tools are distributed under the [MIT License](LICENSE).
+
 SODL covers software, publications and data. Its Open Weights requirements follow models trained on a covered work and later models derived from them. These rules apply to everyone.
 
 The extra duties in [Section 3](licenses/SODL-1.0.md#3-full-copyleft-for-closed-model-owners) apply when a line of business focuses primarily on earning revenue from Closed Models the business owns or controls. Section 1.11 weighs revenue, staff time and operating expenses within each distinct operation, even if it accounts for only a small share of company revenue.
@@ -10,7 +14,7 @@ For example, a cloud provider might sell access to its own Closed Model through 
 
 [Section 1](licenses/SODL-1.0.md#1-definitions) explains which trained models qualify and how to tell whether their weights are open. The same definitions apply when a provider describes a model as “superintelligence” or “AGI”.
 
-> **Which file should I use?** Copy [`licenses/SODL-1.0.md`](licenses/SODL-1.0.md) to adopt SODL. The [MIT license](LICENSE) at the root applies only to this repository’s supporting files, including the guides and examples. Section 9.4 of SODL governs reuse of the license text itself.
+> **Which file should I use?** Copy [`licenses/SODL-1.0.md`](licenses/SODL-1.0.md) to adopt SODL.
 
 ## How SODL compares
 
