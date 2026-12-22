@@ -24,13 +24,15 @@ This preamble explains the purpose of the license. The numbered sections below a
 
 **1.4 Affiliate** means an entity that controls, is controlled by, or is under common control with another. Control means holding more than 50% of the voting interests, or having the power in fact to direct management.
 
-**1.5 AI Model** means a trained computational model that produces outputs in response to input. Outputs include text, code, images, audio, video, data, predictions, recommendations, decisions, plans and actions. Examples include large language models, multimodal models and scientific models that generate, design or predict sequences, structures, molecules or other research data.
+**1.5 AI Model** means any computational model trained or fitted, in whole or in part, on data to produce outputs from inputs. It covers all forms of machine learning, including neural networks, regression models, decision trees, ensembles, support vector machines and nearest-neighbor models. A model qualifies even if its sole task is to classify, rank, score, cluster or predict.
 
-This definition applies whether the model operates alone, consists of multiple trained components working together or forms part of a larger system. Ordinary statistical analysis and a model that only classifies, ranks or scores within a narrow task are excluded. Each version of a model is a separate AI Model.
+Outputs include text, code, images, audio, video, data, predictions, recommendations, decisions, plans and actions. Examples include large language models, multimodal models and scientific models that generate, design or predict sequences, structures, molecules or other research data.
+
+This definition applies whether the model operates alone, consists of multiple trained components working together or forms part of a larger system. Each version of a model is a separate AI Model. Merely calculating or reporting descriptive statistics, such as counts or averages, without fitting or updating a model does not create an AI Model.
 
 For purposes of this License, a model’s functions determine whether it meets this definition, regardless of its architecture, degree of autonomy or claimed level of intelligence. The same test applies to models described as foundation models, artificial general intelligence (AGI), superintelligence or artificial superintelligence (ASI). No present or future label for a model or the system containing it, including a claim that it falls outside the category of AI, changes this test.
 
-**1.6 Weights** means the learned parameters of an AI Model, including adapters, embeddings and any other learned component, together with the tokenizer, configuration and inference code needed to run it at full quality.
+**1.6 Weights** means all learned or fitted components of an AI Model, whatever their form or name. These include parameters, coefficients, adapters, embeddings, learned rules, tree structures, thresholds, cluster centers, support vectors and any examples the model retains as part of its decision rule. Weights also include the tokenizer, configuration and inference code needed to run the model at full quality.
 
 **1.7 Open Weights** means Weights that meet all three of these conditions:
 
@@ -46,11 +48,21 @@ For purposes of this License, a model’s functions determine whether it meets t
 
 **1.10 Closed Model** means an AI Model whose Weights are not Open Weights, whether it is Made Available or used only internally, unless a Legal Bar is the only reason. An AI Model is not a Closed Model while it is only being built and tested.
 
-**1.11 Closed Model Owner** means any person or legal entity that, itself or through an Affiliate, owns a Closed Model or controls the rights in it, such as copyright, trade secrets or an exclusive license to exploit it. One Closed Model is enough, even if the owner also publishes Open Weights for other models. Using a Closed Model does not make anyone its owner. Subscribers, API customers, customers who fine-tune a model that stays in its owner’s hands, developers whose products call a Closed Model, and employees or minority investors of an owner are not owners for that reason alone.
+**1.11 Closed Model Owner** means any person or legal entity that, itself or through an Affiliate, owns a Closed Model or controls the rights in it, such as copyright, trade secrets or an exclusive license to exploit it. One qualifying Closed Model is enough, even if the owner also publishes Open Weights for other models.
+
+For the sole purpose of determining who is a Closed Model Owner in relation to the Work, disregard a Closed Model if both of the following conditions are met.
+
+(a) The model’s capabilities are confined to a single narrow task, such as classifying, ranking or scoring a particular kind of input. Restricting a more capable model’s use or interface to one task is insufficient.
+
+(b) The model is not a Derived Model under Section 1.16 and no Training Use of the Work contributed to building or improving it.
+
+This exception does not limit the obligations in Section 5.
+
+Using a Closed Model does not make anyone its owner. Subscribers, API customers, customers who fine-tune a model that stays in its owner’s hands, developers whose products call a Closed Model, and employees or minority investors of an owner are not owners for that reason alone.
 
 **1.12 Closed AI System** means any system that uses a Closed Model to produce outputs or take actions, directly or through another system, regardless of what the system is called. Examples include chatbots, agents, applications, pipelines and services. Using such a system does not by itself make anyone a Closed Model Owner (Section 1.11).
 
-**1.13 Train** means to use material, or any signal computed from it, to set, adjust, select or combine the Weights of an AI Model. It includes pre-training, fine-tuning, reinforcement learning and distillation, and building datasets or synthetic data for any of these.
+**1.13 Train** means to use material, or any signal computed from it, to fit an AI Model or to create, set, adjust, select or combine its Weights. It includes pre-training, fine-tuning, reinforcement learning and distillation, and building datasets or synthetic data for any of these.
 
 **1.14 Extract** means to take information or data from the Work by automated means. It includes copying, scraping, parsing, indexing, embedding, retrieving, summarizing, translating and analyzing, whether the result is stored or held only briefly in a model’s context.
 
@@ -66,7 +78,7 @@ For purposes of this License, a model’s functions determine whether it meets t
 
 This applies at every generation. A model is a Derived Model however many steps separate it from the Work, and whoever built it. A model is not a Derived Model merely because its training data contained outputs that its builder did not know, and could not reasonably have found out, came from a Derived Model.
 
-**1.17 Training Use** means any step that uses the Work, or anything computed from it, toward setting or changing the Weights of an AI Model. Each of these steps is Training Use on its own:
+**1.17 Training Use** means any step that uses the Work, or anything computed from it, toward fitting an AI Model or creating, setting, changing, selecting or combining its Weights. Each of these steps is Training Use on its own:
 
 (a) collecting, downloading, copying or storing the Work for Training;
 
@@ -120,7 +132,7 @@ This applies at every generation. A model is a Derived Model however many steps 
 
 **3.5 Becoming an owner.** If You become a Closed Model Owner, including by building a Closed Model or through a merger or acquisition, this section applies to You from that day. Within a Reasonable Time You must publish everything closed that You made from the Work, as Section 3.2 requires, or stop using and distributing it. You must move any unfinished Derived Model into a Public Project or delete it.
 
-**3.6 Ceasing to be an owner.** This section stops applying on the day the owner no longer owns any Closed Model, because it has published the Weights as Open Weights, deleted the model or given up its rights in it. It remains responsible for earlier breaches.
+**3.6 Ceasing to be an owner.** This section stops applying on the day the owner no longer qualifies as a Closed Model Owner under Section 1.11, for example because it has published the relevant Weights as Open Weights, deleted the models or given up its rights in them. It remains responsible for earlier breaches.
 
 **3.7 No workarounds.** A Closed Model Owner may not have someone else make a closed work for it from the Work, and You may not make one for it. An owner that pays for, funds or buys the results of someone else’s private Training Use is treated as having done it itself. You may not knowingly supply the Work to anyone so that it can be used to Train a Closed Model. Publishing or selling the Work or a Derivative Work to the general public does not breach this section. Neither does using a Closed Model Owner’s service as Section 4 allows.
 
@@ -174,7 +186,7 @@ Neither exception permits Training, or any Extraction beyond what the exception 
 
 (b) You may not use a Derivative Work, or give anyone permission to use it, to build, Train or improve a Closed Model.
 
-**5.3 Derived Models.** If You build a Derived Model, or Make one Available, You must do all of the following, whether the model is sold, shared or used only internally:
+**5.3 Derived Models.** This section applies to a Derived Model even when it is embedded in software or another product that You may keep proprietary under Sections 5.2 or 10.3. If You build a Derived Model, or Make one Available, You must do all of the following, whether the model is sold, shared or used only internally:
 
 (a) publish its Weights as Open Weights before it is used for anything other than building and testing it;
 
@@ -274,7 +286,7 @@ This is in addition to damages and any other remedy the law provides.
 
 **10.2 How data is protected.** Facts and measurements are often not protected by copyright. Where that is so, this License applies through any database rights, and as a contract with everyone who accepts it under Section 6.3. Access to the data is given in exchange for that agreement. Licensors do not claim to own facts. Anyone who obtains the same facts independently is not bound.
 
-**10.3 Findings.** If You are not a Closed Model Owner, the findings, publications, products and inventions You make by studying the data are Yours, on the terms of Section 5.2. Findings, figures and summary statistics need not carry these terms if nobody could rebuild the data from them. A Closed Model Owner must follow Section 3.2.
+**10.3 Findings.** If You are not a Closed Model Owner, the findings, publications, products and inventions You make by studying the data are Yours, on the terms of Section 5.2. Findings, figures and summary statistics need not carry these terms if nobody could rebuild the data from them. This exception does not extend to a Derived Model or its Weights, even if the data cannot be reconstructed from them (Section 5.8). A Closed Model Owner must follow Section 3.2.
 
 **10.4 Sharing data.** When You give the data to anyone, You must pass on the terms that apply. For the data itself, that is this License. For a dataset that is Your Derivative Work, it is the terms You chose, including what Section 5.2(a) requires. Have recipients accept the terms before access where that is practical.
 

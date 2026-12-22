@@ -8,6 +8,26 @@ SODL covers software, publications and data. It distinguishes people who **use**
 
 > **Which file should I use?** Copy [`licenses/SODL-1.0.md`](licenses/SODL-1.0.md) to adopt SODL. The [MIT license](LICENSE) at the root applies only to this repository’s supporting files, including the guides and examples. Section 9.4 of SODL governs reuse of the license text itself.
 
+## How SODL compares
+
+**GPLv3 ties copyleft to sharing copies of covered software.** Recipients get the right to study, modify and redistribute it. **SODL ties copyleft to Derived Models and to what Closed Model Owners make from the work.** MIT allows proprietary redistribution with notices.
+
+For example, a team that owns no Closed Model can sell a modified program under proprietary terms if it preserves the SODL conditions in §5.2. If the team also trains a model on that program, §5.3 generally requires it to publish the weights before putting the model to work, even if only employees use it.
+
+| Question | [SODL 1.0 draft](licenses/SODL-1.0.md) | [MIT](https://opensource.org/license/mit) | [GNU GPLv3](https://opensource.org/license/gpl-3.0) |
+| --- | --- | --- | --- |
+| Can I keep software changes private? | Yes, unless you are a Closed Model Owner. Owners must publish covered changes before use beyond building and testing (§§3.2, 5.2). | Yes. | Yes, if you keep the modified program in-house (§2). |
+| What if I distribute a modified program? | Preserve notices and specified conditions. Closed Model Owners must publish under SODL with source (§§3.2, 5.2, 5.6). | Keep the copyright and permission notices. You can use proprietary terms for your changes. | License the covered work as a whole under GPLv3. For binaries, provide access to the corresponding source (§§4–6). |
+| What if I only offer network access? | Anyone providing access to a Derived Model, including by API, must obtain agreement to the terms listed in §5.3(d). | No source disclosure requirement. | Network interaction alone, without transferring a copy, does not trigger source sharing (§0). |
+| Can I use the work to train a closed model? | No. The prohibition covers every training step (§§5.4, 5.8–5.9). | No specific AI training rule. | No specific AI training rule. |
+| Must training be public? | Closed Model Owners must use a Public Project from the first training step, including data collection (§§1.17–1.18, 3.8). | No. | No. |
+| When must I publish model weights? | Before using a Derived Model beyond building and testing, subject to §5.3. The rules follow later generations, including distillation (§1.16). | No express weight publication rule. | No express weight publication rule. |
+| Can a provider train on work I submit to a closed AI tool? | The Closed Model Owner may process the work to answer your request but may not train on it (§4.3). | No specific rule. | No specific rule. |
+| What about research data? | Sets sharing terms, requires citation when publishing findings and bars attempts to identify individuals (§§10.4–10.6). | No data-specific terms. | No data-specific terms. |
+| Is there an express patent grant? | Yes, for specified claims (§2.4). | No. | Yes, for contributors’ essential patent claims (§11). |
+
+The table summarizes express license terms. Where a license is silent on AI training, its general conditions and applicable law may still matter.
+
 ## Which sections apply to me?
 
 | If you want to… | Start here |
