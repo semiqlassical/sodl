@@ -4,7 +4,9 @@
 
 SODL covers software, publications and data. Its Open Weights requirements follow models trained on a covered work and later models derived from them. These rules apply to everyone.
 
-The extra duties in [Section 3](licenses/SODL-1.0.md#3-full-copyleft-for-closed-model-owners) apply when a business or separately managed division primarily earns or seeks revenue from Closed Models it owns or controls. Section 1.11 weighs revenue, staff time and operating expenses together. A side project alone does not qualify. If a division qualifies, the duties also cover those acting for it. Independent divisions remain subject to the ordinary terms.
+The extra duties in [Section 3](licenses/SODL-1.0.md#3-full-copyleft-for-closed-model-owners) apply when a line of business focuses primarily on earning revenue from Closed Models the business owns or controls. Section 1.11 weighs revenue, staff time and operating expenses within each distinct operation, even if it accounts for only a small share of company revenue.
+
+For example, a cloud provider might sell access to its own Closed Model through an API. If the API service has its own commercial objective and sustained resources, assess it separately even when it shares a budget with cloud storage and both appear on one bill. Section 3 covers work by or for the qualifying service. Independent storage work remains under the ordinary terms.
 
 [Section 1](licenses/SODL-1.0.md#1-definitions) explains which trained models qualify and how to tell whether their weights are open. The same definitions apply when a provider describes a model as “superintelligence” or “AGI”.
 
@@ -14,7 +16,7 @@ The extra duties in [Section 3](licenses/SODL-1.0.md#3-full-copyleft-for-closed-
 
 **GPLv3 ties copyleft to sharing copies of covered software.** Recipients get the right to study, modify and redistribute it. **SODL ties copyleft to Derived Models and to what Closed Model Owners make from the work.** MIT allows proprietary redistribution with notices.
 
-For example, a company that primarily supports open-weight models and runs a minor closed-model project can sell a modified program under proprietary terms if it preserves the SODL conditions in §5.2. If it also trains a model on that program, §5.3 generally requires it to publish the weights before putting the model to work, even if only employees use it.
+A company that primarily supports open-weight models and has an incidental closed-model feature can sell a modified program under proprietary terms if it preserves the SODL conditions in §5.2. If it also trains a model on that program, §5.3 generally requires it to publish the weights before putting the model to work, even if only employees use it.
 
 | Question | [SODL 1.0 draft](licenses/SODL-1.0.md) | [MIT](https://opensource.org/license/mit) | [GNU GPLv3](https://opensource.org/license/gpl-3.0) |
 | --- | --- | --- | --- |

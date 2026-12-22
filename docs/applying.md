@@ -34,7 +34,8 @@ Section 1 defines AI Model, Open Weights and Closed Model. The same
 definitions apply to models described as AGI or superintelligence.
 
 Section 1.11 defines Closed Model Owners by their commercial rights
-and principal business. If you qualify, Section 3 requires you to
+and the principal activity of each distinct line of business. For
+work by or for a qualifying operation, Section 3 requires you to
 publish covered results under SODL and conduct training on the work
 in a Public Project from the first step.
 
