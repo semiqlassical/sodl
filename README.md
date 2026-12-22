@@ -2,7 +2,9 @@
 
 **Version 1.0 · Working draft** · [Read SODL](licenses/SODL-1.0.md) · [Download the working text](https://raw.githubusercontent.com/semiqlassical/sodl/main/licenses/SODL-1.0.md) · [How to apply it](docs/applying.md)
 
-SODL covers software, publications and data. It distinguishes people who **use** a Closed Model from those who **own** one. It sets Open Weights requirements for models trained on a covered work and for later models derived from them.
+SODL covers software, publications and data. Its Open Weights requirements follow models trained on a covered work and later models derived from them. These rules apply to everyone.
+
+The extra duties in [Section 3](licenses/SODL-1.0.md#3-full-copyleft-for-closed-model-owners) apply when a business or separately managed division primarily earns or seeks revenue from Closed Models it owns or controls. Section 1.11 weighs revenue, staff time and operating expenses together. A side project alone does not qualify. If a division qualifies, the duties also cover those acting for it. Independent divisions remain subject to the ordinary terms.
 
 [Section 1](licenses/SODL-1.0.md#1-definitions) explains which trained models qualify and how to tell whether their weights are open. The same definitions apply when a provider describes a model as “superintelligence” or “AGI”.
 
@@ -12,7 +14,7 @@ SODL covers software, publications and data. It distinguishes people who **use**
 
 **GPLv3 ties copyleft to sharing copies of covered software.** Recipients get the right to study, modify and redistribute it. **SODL ties copyleft to Derived Models and to what Closed Model Owners make from the work.** MIT allows proprietary redistribution with notices.
 
-For example, a team that owns no Closed Model can sell a modified program under proprietary terms if it preserves the SODL conditions in §5.2. If the team also trains a model on that program, §5.3 generally requires it to publish the weights before putting the model to work, even if only employees use it.
+For example, a company that primarily supports open-weight models and runs a minor closed-model project can sell a modified program under proprietary terms if it preserves the SODL conditions in §5.2. If it also trains a model on that program, §5.3 generally requires it to publish the weights before putting the model to work, even if only employees use it.
 
 | Question | [SODL 1.0 draft](licenses/SODL-1.0.md) | [MIT](https://opensource.org/license/mit) | [GNU GPLv3](https://opensource.org/license/gpl-3.0) |
 | --- | --- | --- | --- |
@@ -22,7 +24,7 @@ For example, a team that owns no Closed Model can sell a modified program under 
 | Can I use the work to train a closed model? | No. The prohibition covers every training step (§§5.4, 5.8–5.9). | No specific AI training rule. | No specific AI training rule. |
 | Must training be public? | Closed Model Owners must use a Public Project from the first training step, including data collection (§§1.17–1.18, 3.8). | No. | No. |
 | When must I publish model weights? | Before using a Derived Model beyond building and testing, subject to §5.3. The rules follow later generations, including distillation (§1.16). | No express weight publication rule. | No express weight publication rule. |
-| Can a provider train on work I submit to a closed AI tool? | The Closed Model Owner may process the work to answer your request but may not train on it (§4.3). | No specific rule. | No specific rule. |
+| Can a provider train on work I submit to a closed AI tool? | No. Each provider may process it only to answer your request, regardless of its main business (§4.3). | No specific rule. | No specific rule. |
 | What about research data? | Sets sharing terms, requires citation when publishing findings and bars attempts to identify individuals (§§10.4–10.6). | No data-specific terms. | No data-specific terms. |
 | Is there an express patent grant? | Yes, for specified claims (§2.4). | No. | Yes, for contributors’ essential patent claims (§11). |
 

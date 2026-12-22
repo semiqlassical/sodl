@@ -8,7 +8,7 @@ This license lets people use, change and share software, publications and data o
 
 If you are not a Closed Model Owner, you may use any tool with the work, including one that runs on someone else’s Closed Model. Subject to Section 5, you may keep what you make private, license it or sell it.
 
-If you are a Closed Model Owner, full copyleft applies. Anything you make from the work must be open on these same terms, whether it is a model, software, a publication or anything else. If you train a model on the work, you must do it in public from the first step.
+Full copyleft applies to businesses that qualify as Closed Model Owners under Section 1.11. Their principal business is earning revenue from Closed Models they own or control. They must share what they make from the work on these same terms and conduct any training on the work in public from the first step.
 
 The Open Weights requirements follow every generation of Derived Models, including models trained by distillation. The same rules apply whatever the model is called, including “superintelligence”.
 
@@ -20,7 +20,7 @@ This preamble explains the purpose of the license. The numbered sections below a
 
 **1.2 Licensor** means each person or organization that holds rights in the Work and releases it under this License. Each contributor is a Licensor of its own contribution.
 
-**1.3 You** means anyone who uses the Work or exercises any right under this License. An organization includes its Affiliates.
+**1.3 You** means anyone who uses the Work or exercises any right under this License. An organization includes its Affiliates, subject to Sections 1.11 and 3.4 when determining the scope of duties specific to Closed Model Owners.
 
 **1.4 Affiliate** means an entity that controls, is controlled by, or is under common control with another. Control means holding more than 50% of the voting interests, or having the power in fact to direct management.
 
@@ -48,17 +48,21 @@ For purposes of this License, a model’s functions determine whether it meets t
 
 **1.10 Closed Model** means an AI Model whose Weights are not Open Weights, whether it is Made Available or used only internally, unless a Legal Bar is the only reason. An AI Model is not a Closed Model while it is only being built and tested.
 
-**1.11 Closed Model Owner** means any person or legal entity that, itself or through an Affiliate, owns a Closed Model or controls the rights in it, such as copyright, trade secrets or an exclusive license to exploit it. One qualifying Closed Model is enough, even if the owner also publishes Open Weights for other models.
+**1.11 Closed Model Owner** means a person or organization that, directly or through an Affiliate, owns or controls the commercial rights to one or more Closed Models and carries on a business whose principal commercial activity is bringing those models or their capabilities to market for revenue. Both conditions must be met. The following rules apply throughout this License.
 
-For the sole purpose of determining who is a Closed Model Owner in relation to the Work, disregard a Closed Model if both of the following conditions are met.
+(a) **Scope.** Assess each separately managed division with its own commercial offerings and identifiable staff or budget. Otherwise assess the business as a whole. Treat functions serving the same offering as one operation even if different Affiliates hold the rights, employ the staff or collect payment. The person or organization is a Closed Model Owner only for activities of or on behalf of a qualifying business or division.
 
-(a) The model’s capabilities are confined to a single narrow task, such as classifying, ranking or scoring a particular kind of input. Restricting a more capable model’s use or interface to one task is insufficient.
+(b) **Commercial activity.** Count licensing those Closed Models, selling access to them and commercializing products or services whose principal value to users comes from those models’ capabilities or outputs. This includes subscriptions, APIs, embedded services and advertising-funded offerings, whether provided directly or through others. Using a model internally or as an incidental feature does not by itself count.
 
-(b) The model is not a Derived Model under Section 1.16 and no Training Use of the Work contributed to building or improving it.
+(c) **Principal activity.** The activities in paragraph (b), taken together, must be the main commercial undertaking of the business or division. Compare them with its other activities, including its work on models with Open Weights. Weigh together the share of external revenue each activity generates, the employee and contractor time devoted to it, and its operating expenses, including computing costs. No single factor controls. No fixed percentage, minimum revenue or headcount applies. An incidental or secondary line of business is insufficient.
 
-This exception does not limit the obligations in Section 5.
+(d) **Evidence.** Assess the business at the time of the activity in question using ordinary business records for the preceding 12 months or its operating history if shorter. Count each sale outside the organization and its Affiliates once. Allocate bundled revenue and shared costs reasonably and consistently. If the business is new, has little or no revenue or has materially changed direction, give particular weight to current staffing, committed operating expenses and customer contracts. Assess actual operations regardless of labels, internal transfers or outsourcing.
 
-Using a Closed Model does not make anyone its owner. Subscribers, API customers, customers who fine-tune a model that stays in its owner’s hands, developers whose products call a Closed Model, and employees or minority investors of an owner are not owners for that reason alone.
+(e) **Unrelated narrow models.** Disregard a model for this test if its capabilities are confined to a single narrow task, it is not a Derived Model under Section 1.16 and no Training Use of the Work contributed to building or improving it. Restricting a more capable model’s use or interface to one task is insufficient.
+
+(f) **Use and control.** Control of commercial rights includes the power to decide who may commercially exploit a model, for example under an exclusive license. Subscribing to, calling or fine-tuning another party’s model through its service does not by itself confer control. Employment or a minority investment alone is insufficient.
+
+The restrictions on providers in Section 4.3 and the rules for training and Derived Models in Section 5 apply regardless of whether this definition is met.
 
 **1.12 Closed AI System** means any system that uses a Closed Model to produce outputs or take actions, directly or through another system, regardless of what the system is called. Examples include chatbots, agents, applications, pipelines and services. Using such a system does not by itself make anyone a Closed Model Owner (Section 1.11).
 
@@ -128,11 +132,11 @@ This applies at every generation. A model is a Derived Model however many steps 
 
 **3.3 No closed models.** A Closed Model Owner may not use the Work, or anything it makes from the Work, to build, Train or improve a Closed Model.
 
-**3.4 People acting for it.** This section covers its Affiliates, and employees, contractors and agents acting for it. A person who works for a Closed Model Owner may use the Work personally, on the terms for everyone else, for purposes unconnected with that job.
+**3.4 Scope of the duties.** The duties of a Closed Model Owner extend to other divisions, Affiliates, employees, contractors and agents only to the extent they act for the qualifying business or division, directly or through an intermediary. Independent activities of other divisions and Affiliates remain subject to the terms for everyone else. The same applies to personal use unconnected with that work.
 
-**3.5 Becoming an owner.** If You become a Closed Model Owner, including by building a Closed Model or through a merger or acquisition, this section applies to You from that day. Within a Reasonable Time You must publish everything closed that You made from the Work, as Section 3.2 requires, or stop using and distributing it. You must move any unfinished Derived Model into a Public Project or delete it.
+**3.5 Becoming an owner.** Whenever You become a Closed Model Owner under Section 1.11, this section applies from that day to the qualifying business. Within a Reasonable Time You must publish the closed results of that business covered by Section 3.2 or stop using and distributing them. You must move any unfinished Derived Model of that business into a Public Project or delete it.
 
-**3.6 Ceasing to be an owner.** This section stops applying on the day the owner no longer qualifies as a Closed Model Owner under Section 1.11, for example because it has published the relevant Weights as Open Weights, deleted the models or given up its rights in them. It remains responsible for earlier breaches.
+**3.6 Ceasing to be an owner.** The duties specific to a Closed Model Owner stop applying when the business ceases to meet either condition in Section 1.11. Responsibility for earlier breaches and the obligations that apply to everyone continue.
 
 **3.7 No workarounds.** A Closed Model Owner may not have someone else make a closed work for it from the Work, and You may not make one for it. An owner that pays for, funds or buys the results of someone else’s private Training Use is treated as having done it itself. You may not knowingly supply the Work to anyone so that it can be used to Train a Closed Model. Publishing or selling the Work or a Derivative Work to the general public does not breach this section. Neither does using a Closed Model Owner’s service as Section 4 allows.
 
@@ -140,9 +144,9 @@ This applies at every generation. A model is a Derived Model however many steps 
 
 **3.9 One place only.** Outside the Public Project, the Work and anything computed from it may not be in any data, code or system that the owner uses to build a Closed Model. Finding it there is a breach, even if no model has come out of it. The same applies to the Derived Model and its outputs.
 
-**3.10 Statement with each Closed Model.** If an owner has ever taken a step of Training Use, even before it became an owner, it must publish a statement with every Closed Model it Trains afterward. A senior officer must sign it. It must say that neither the Work, nor anything computed or derived from it, was used to build that model.
+**3.10 Statement with each Closed Model.** If a qualifying business or division has ever taken a step of Training Use, even before it qualified, the Closed Model Owner must publish a statement with each Closed Model subsequently Trained by or for that business or division while it qualifies. A senior officer must sign it. It must say that neither the Work, nor anything computed or derived from it, was used to build that model.
 
-**3.11 Who must prove it.** If a Licensor gives reasonable evidence that the Work was used outside a Public Project, the owner must show from its records which of its Closed Models did not use it. This covers every Closed Model it Trained after it first obtained the Work. Reasonable evidence includes:
+**3.11 Who must prove it.** If a Licensor gives reasonable evidence that the Work was used outside a Public Project by or for a qualifying business or division, the owner must show from its records which of its Closed Models did not use it. This covers every Closed Model Trained by or for that business or division after it first obtained the Work. Reasonable evidence includes:
 
 (a) collection of the Work by the owner’s training crawlers or data systems, with no Public Project;
 
@@ -158,15 +162,15 @@ The Licensor may ask for an independent expert, bound to confidentiality, to che
 
 **4.2 What You make.** AI help does not change Your rights or duties. If the result is a Derivative Work, Section 5.2 applies. If You are not a Closed Model Owner, facts, ideas and skills You learn from the Work are free to use. Section 10 adds terms for data.
 
-**4.3 Limits on the model’s owner.** When You use a Closed AI System, the Closed Model Owner behind it may process the Work only as needed to answer Your request. It may not:
+**4.3 Limits on service providers.** When You use a Closed AI System, each provider that processes the Work for You, including any upstream provider, may do so only as needed to answer Your request. This applies whether or not the provider is a Closed Model Owner. It may not:
 
 (a) Train or improve any AI Model, or take any other step of Training Use, with the Work, with inputs that contain it, or with outputs drawn from it;
 
 (b) keep the Work longer than it needs to serve You or the law requires, or add it to any dataset; or
 
-(c) use the Work for any purpose of its own. Section 3 governs any copy it obtains for itself, including through its own agents or crawlers.
+(c) use the Work for any purpose of its own. A copy obtained independently remains subject to the other terms of this License, including Section 3 where applicable.
 
-**4.4 Service terms cannot widen this.** You cannot give a Closed Model Owner rights in the Work that You do not hold. Accepting its terms, or leaving a training setting switched on, gives it none. You are not responsible for an owner’s breach of Section 4.3, unless You supplied the Work so that it could Train on it.
+**4.4 Service terms cannot widen this.** You cannot give a provider rights in the Work that You do not hold. Accepting its terms, or leaving a training setting switched on, gives it none. You are not responsible for a provider’s breach of Section 4.3, unless You supplied the Work so that it could Train on it.
 
 **4.5 Limited exceptions.** Despite Section 3, a Closed Model Owner may also provide:
 
@@ -186,7 +190,15 @@ Neither exception permits Training, or any Extraction beyond what the exception 
 
 (b) You may not use a Derivative Work, or give anyone permission to use it, to build, Train or improve a Closed Model.
 
-**5.3 Derived Models.** This section applies to a Derived Model even when it is embedded in software or another product that You may keep proprietary under Sections 5.2 or 10.3. If You build a Derived Model, or Make one Available, You must do all of the following, whether the model is sold, shared or used only internally:
+**5.3 Derived Models.** This section applies to a Derived Model even when it is embedded in software, a device, a product or a service that You may keep proprietary under Sections 5.2 or 10.3.
+
+For this section, a model is **embedded** if it is supplied as a component or if any feature runs it or causes it to run, directly or indirectly. The model may be bundled with the product or loaded separately. It may run locally, remotely or across multiple systems. This includes calls through an API, harness, wrapper, plug-in, agent, gateway, pipeline or any other intermediary, alone or in combination. The same rules apply regardless of who hosts the model or holds its Weights.
+
+You give someone access to a Derived Model when You enable them to use a feature that invokes it on their behalf, even if it runs automatically, in the background or in batches and they receive only a result, decision or action. When You give that access to anyone outside Your organization, You Make the model Available under Section 1.9. Sharing a previously generated output alone does not give access to the model.
+
+Calling a model does not by itself make it a Derived Model under Section 1.16 or make You a Closed Model Owner under Section 1.11.
+
+If You build a Derived Model, or Make one Available, You must do all of the following, whether the model is sold, shared or used only internally:
 
 (a) publish its Weights as Open Weights before it is used for anything other than building and testing it;
 
@@ -194,7 +206,7 @@ Neither exception permits Training, or any Extraction beyond what the exception 
 
 (c) state publicly that the model was Trained on the Work, or descends from a model that was, with a link to the Work and to this License; and
 
-(d) have everyone You give access to the model, including through an API, agree to Sections 5.3, 5.4 and 5.8 to 5.12 as terms that a Licensor can enforce.
+(d) have everyone You give direct or indirect access to the model, including through an API or any feature described above, agree to Sections 5.3, 5.4 and 5.8 to 5.12 as terms that a Licensor can enforce.
 
 The same duties apply to every later version, and to every Derived Model built from it, whoever builds it. If the Weights are already published as Open Weights, a link to them meets (a). You need not publish a model that You never used beyond building and testing it, and that You delete when You stop working on it. A Closed Model Owner may not rely on this exception. If a Legal Bar prevents You from meeting (a), You must meet it as far as the law allows.
 
