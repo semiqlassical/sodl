@@ -4,13 +4,13 @@ Version 1.0
 
 ## Preamble
 
-This license keeps a work free for people and for open AI, and stops the owners of closed AI models from building anything closed with it. It covers software, publications and data of every kind, including experimental and biological data.
+This license lets people use, change and share software, publications and data of every kind, including experimental and biological data. It permits training artificial intelligence (AI) models on the work under the Open Weights requirements of Section 5.3. No one may use the work to build, train or improve a Closed Model. [Section 1](#1-definitions) defines AI Model (1.5), Open Weights (1.7), Closed Model (1.10) and Closed Model Owner (1.11).
 
-If you do not own a closed AI model, you may use, copy, change and share the work with any tool, including an AI tool that runs on someone else’s closed model. What you make is yours to keep private, license or sell. The one thing you may not make from it is a closed AI model.
+If you are not a Closed Model Owner, you may use any tool with the work, including one that runs on someone else’s Closed Model. Subject to Section 5, you may keep what you make private, license it or sell it.
 
-If you own a closed AI model, full copyleft applies. Anything you make from the work must be open on these same terms, whether it is a model, software, a publication or anything else. If you train a model on the work, you must do it in public from the first step.
+If you are a Closed Model Owner, full copyleft applies. Anything you make from the work must be open on these same terms, whether it is a model, software, a publication or anything else. If you train a model on the work, you must do it in public from the first step.
 
-Any model trained on the work must have open weights, whoever trains it. So must every later model distilled or built from that one.
+The Open Weights requirements follow every generation of Derived Models, including models trained by distillation. The same rules apply whatever the model is called, including “superintelligence”.
 
 This preamble explains the purpose of the license. The numbered sections below are the binding terms.
 
@@ -24,7 +24,11 @@ This preamble explains the purpose of the license. The numbered sections below a
 
 **1.4 Affiliate** means an entity that controls, is controlled by, or is under common control with another. Control means holding more than 50% of the voting interests, or having the power in fact to direct management.
 
-**1.5 AI Model** means a trained model that generates text, code, images, audio, video, data or actions in response to input. It includes large language models, multimodal models, and scientific models that generate, design or predict sequences, structures, molecules or other research data. It does not include ordinary statistical analysis, or a model that only classifies, ranks or scores within a narrow task. Each version of a model is a separate AI Model.
+**1.5 AI Model** means a trained computational model that produces outputs in response to input. Outputs include text, code, images, audio, video, data, predictions, recommendations, decisions, plans and actions. Examples include large language models, multimodal models and scientific models that generate, design or predict sequences, structures, molecules or other research data.
+
+This definition applies whether the model operates alone, consists of multiple trained components working together or forms part of a larger system. Ordinary statistical analysis and a model that only classifies, ranks or scores within a narrow task are excluded. Each version of a model is a separate AI Model.
+
+For purposes of this License, a model’s functions determine whether it meets this definition, regardless of its architecture, degree of autonomy or claimed level of intelligence. The same test applies to models described as foundation models, artificial general intelligence (AGI), superintelligence or artificial superintelligence (ASI). No present or future label for a model or the system containing it, including a claim that it falls outside the category of AI, changes this test.
 
 **1.6 Weights** means the learned parameters of an AI Model, including adapters, embeddings and any other learned component, together with the tokenizer, configuration and inference code needed to run it at full quality.
 
@@ -44,7 +48,7 @@ This preamble explains the purpose of the license. The numbered sections below a
 
 **1.11 Closed Model Owner** means any person or legal entity that, itself or through an Affiliate, owns a Closed Model or controls the rights in it, such as copyright, trade secrets or an exclusive license to exploit it. One Closed Model is enough, even if the owner also publishes Open Weights for other models. Using a Closed Model does not make anyone its owner. Subscribers, API customers, customers who fine-tune a model that stays in its owner’s hands, developers whose products call a Closed Model, and employees or minority investors of an owner are not owners for that reason alone.
 
-**1.12 Closed AI System** means a chatbot, agent, application, pipeline or service that runs on a Closed Model.
+**1.12 Closed AI System** means any system that uses a Closed Model to produce outputs or take actions, directly or through another system, regardless of what the system is called. Examples include chatbots, agents, applications, pipelines and services. Using such a system does not by itself make anyone a Closed Model Owner (Section 1.11).
 
 **1.13 Train** means to use material, or any signal computed from it, to set, adjust, select or combine the Weights of an AI Model. It includes pre-training, fine-tuning, reinforcement learning and distillation, and building datasets or synthetic data for any of these.
 
@@ -248,9 +252,17 @@ This is in addition to damages and any other remedy the law provides.
 
 **9.2 Governing law.** The law of the place where the Licensor lives or has its main office governs this License, unless the Licensor names another law in the notice attached to the Work.
 
-**9.3 Versions.** Only the version named in the notice applies, unless the notice says “or any later version”. Only the license steward, Semiqlassical (https://github.com/semiqlassical), may publish a later version. It must keep the purpose stated in the preamble.
+**9.3 Versions and stewardship.**
 
-**9.4 This text.** Anyone may copy and use this License unchanged. A changed version must use a different name.
+(a) **Applicable terms.** The version identified in the notice accompanying the Work governs that distribution. If the notice says “or any later version”, You may choose that version or a later version published under this Section. Publication of new or revised text does not, by itself, amend an existing license.
+
+(b) **Authority.** Semiqlassical (https://github.com/semiqlassical) is the initial steward of this License. Only the current steward may publish later versions under the name “Semiqlassical Open Derivative License” or the abbreviation “SODL”. Each later version must preserve the purpose stated in the preamble.
+
+(c) **Succession.** The current steward may appoint another organization as its sole successor by issuing a public notice signed by authorized representatives of both organizations. The notice must identify both organizations, state an effective date and record the successor’s acceptance of the role on the terms of this Section. The appointment takes effect on the stated date or upon publication of the signed notice, whichever is later. At that time, the successor alone assumes the steward’s authority and duties under this Section.
+
+(d) **Continuity of existing licenses.** A change of steward does not constitute an assignment or novation of any existing license. It neither amends nor revokes any grant, and it confers no rights in the Work or independent authority to enforce this License. The terms governing each prior distribution continue to govern use and redistribution under that grant, including any choice of version under paragraph (a). All rights, obligations, liabilities, claims, defenses and remedies remain unaffected by the change. No new grant, acceptance of terms or replacement of notices is required solely because the steward changes.
+
+**9.4 This text.** Anyone may copy and use this License unchanged. A changed version must use a different name unless the current steward publishes it under Section 9.3.
 
 **9.5 Contributions.** Anything You submit for inclusion in the Work is released under this License, unless You clearly say otherwise.
 
