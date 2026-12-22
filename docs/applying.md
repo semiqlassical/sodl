@@ -1,7 +1,6 @@
 # How to apply SODL 1.0
 
-This guide accompanies the [Semiqlassical Open Derivative License, version 1.0](../licenses/SODL-1.0.md).
-The numbered sections of the license contain the binding terms.
+This guide accompanies the [working text of SODL 1.0](../licenses/SODL-1.0.md). The examples link to [revision `1e936ce`](https://github.com/semiqlassical/sodl/blob/1e936ce328f26a121aa9974334291b25a7091b2a/licenses/SODL-1.0.md) so recipients can retrieve the same wording even if the draft changes. If you use another revision, link to that exact text in each notice.
 
 ## Before you apply it
 
@@ -9,7 +8,7 @@ Check that you can license the material you plan to release. Identify any third-
 
 ## Apply the license
 
-1. Download [`SODL-1.0.md`](https://github.com/semiqlassical/sodl/releases/download/v1.0/SODL-1.0.md). For software, save that file as `LICENSE` in your project. For a publication, link to the [versioned text](https://github.com/semiqlassical/sodl/blob/v1.0/licenses/SODL-1.0.md). This repository’s root `LICENSE` covers the supporting files under MIT.
+1. Download [`SODL-1.0.md`](https://raw.githubusercontent.com/semiqlassical/sodl/1e936ce328f26a121aa9974334291b25a7091b2a/licenses/SODL-1.0.md). For software, save that file as `LICENSE` in your project. For a publication, link to the [versioned text](https://github.com/semiqlassical/sodl/blob/1e936ce328f26a121aa9974334291b25a7091b2a/licenses/SODL-1.0.md). This repository’s root `LICENSE` covers the supporting files under MIT.
 2. Add the [notice](#notice) to your README, source files, title page or website footer as appropriate. Keep any existing notices and identify changes with their dates as described in [Section 5.6](../licenses/SODL-1.0.md#5-your-own-works-and-copyleft-for-ai-models).
 3. For works you host online, see the [machine-readable reservation examples](#web-reservations).
 4. Where practical, ask recipients to accept the terms before access. See [Section 6.3](../licenses/SODL-1.0.md#6-reserved-rights-and-acceptance).
@@ -29,9 +28,12 @@ Replace `[year]` and `[name]` with the copyright year and holder. In the product
 ```
 Copyright (c) [year] [name]
 Licensed under the Semiqlassical Open Derivative License, version 1.0.
-Full terms: https://github.com/semiqlassical/sodl/blob/v1.0/licenses/SODL-1.0.md
+Full terms: https://github.com/semiqlassical/sodl/blob/1e936ce328f26a121aa9974334291b25a7091b2a/licenses/SODL-1.0.md
 
-If you own a closed AI model, anything you make from this work must be
+Section 1 defines AI Model, Open Weights and Closed Model. The same
+definitions apply to models described as AGI or superintelligence.
+
+If you are a Closed Model Owner, anything you make from this work must be
 fully open under the same license, even if you use it only internally.
 You may train on it only in a project that is public from the first step.
 Private training is not permitted, whatever you plan to publish later.
@@ -53,10 +55,10 @@ SPDX-License-Identifier: LicenseRef-SODL-1.0
 ```
 This product contains material from [work], licensed under the Semiqlassical
 Open Derivative License, version 1.0.
-Full terms: https://github.com/semiqlassical/sodl/blob/v1.0/licenses/SODL-1.0.md
+Full terms: https://github.com/semiqlassical/sodl/blob/1e936ce328f26a121aa9974334291b25a7091b2a/licenses/SODL-1.0.md
 For that material, you agree to Sections 3, 4.3, 5.3, 5.4 and 5.8 to 5.12
 of that license, and its licensors may enforce them. You may not use this
-product to build, train or improve a closed AI model, or for any step
+product to build, train or improve a Closed Model, or for any step
 toward doing so.
 ```
 
@@ -69,7 +71,7 @@ This model was trained on [work], or descends from a model that was.
 Its Weights are licensed under the Semiqlassical Open Derivative License,
 version 1.0.
 Open Weights: [link to weights]
-Full terms: https://github.com/semiqlassical/sodl/blob/v1.0/licenses/SODL-1.0.md
+Full terms: https://github.com/semiqlassical/sodl/blob/1e936ce328f26a121aa9974334291b25a7091b2a/licenses/SODL-1.0.md
 By using this model or its outputs you agree to Sections 5.3, 5.4 and
 5.8 to 5.12, which the licensors of [work] may enforce. You may not use
 either to build, train or improve a Closed Model, even for internal use.
@@ -81,7 +83,7 @@ The [TDM Reservation Protocol](https://w3c.github.io/cg-reports/tdmrep/CG-FINAL-
 
 ```html
 <meta name="tdm-reservation" content="1">
-<meta name="tdm-policy" content="https://github.com/semiqlassical/sodl/blob/v1.0/licenses/SODL-1.0.md">
+<meta name="tdm-policy" content="https://github.com/semiqlassical/sodl/blob/1e936ce328f26a121aa9974334291b25a7091b2a/licenses/SODL-1.0.md">
 ```
 
 The following `robots.txt` example uses the syntax from an [IETF draft](https://datatracker.ietf.org/doc/draft-ietf-aipref-attach/05/). Preserve any access restrictions your site already uses.
